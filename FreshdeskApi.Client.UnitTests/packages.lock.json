@@ -25,9 +25,9 @@
       },
       "ReportGenerator": {
         "type": "Direct",
-        "requested": "[5.6.1, )",
-        "resolved": "5.6.1",
-        "contentHash": "GQPJiHRMtdCU8W6eS4XcCSqjkHlzkG0GybgDoaRXoHGXCDmwUS7FLby1txm/2Ag+jVJIohUgsX6OgsjrJe9A1w=="
+        "requested": "[5.6.2, )",
+        "resolved": "5.6.2",
+        "contentHash": "J7Qw3qZV8ze3iCWelzx7aY9b9pjs1ktI3jN/z0SEGYLM7walDFkin//6t5Ix0MYBLCJ3BwOWc08FBVbO9A8EWA=="
       },
       "xunit.v3.mtp-v2": {
         "type": "Direct",
@@ -350,9 +350,9 @@
       },
       "ReportGenerator": {
         "type": "Direct",
-        "requested": "[5.6.1, )",
-        "resolved": "5.6.1",
-        "contentHash": "GQPJiHRMtdCU8W6eS4XcCSqjkHlzkG0GybgDoaRXoHGXCDmwUS7FLby1txm/2Ag+jVJIohUgsX6OgsjrJe9A1w=="
+        "requested": "[5.6.2, )",
+        "resolved": "5.6.2",
+        "contentHash": "J7Qw3qZV8ze3iCWelzx7aY9b9pjs1ktI3jN/z0SEGYLM7walDFkin//6t5Ix0MYBLCJ3BwOWc08FBVbO9A8EWA=="
       },
       "xunit.v3.mtp-v2": {
         "type": "Direct",
