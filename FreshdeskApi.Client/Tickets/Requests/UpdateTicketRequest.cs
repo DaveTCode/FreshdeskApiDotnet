@@ -22,7 +22,7 @@ public class UpdateTicketRequest : IRequestWithAttachment, IRequestWithAdditiona
     public UpdateTicketRequest(TicketStatus? status = null, TicketPriority? priority = null, TicketSource? source = null,
         string? description = null, string? requesterName = null, long? requesterId = null, string? email = null, string? facebookId = null,
         string? phoneNumber = null, string? twitterId = null, string? uniqueExternalId = null, long? responderId = null,
-        Dictionary<string, string?>? customFields = null, DateTimeOffset? dueBy = null, long? emailConfigId = null,
+        Dictionary<string, object?>? customFields = null, DateTimeOffset? dueBy = null, long? emailConfigId = null,
         DateTimeOffset? firstResponseDueBy = null, long? groupId = null, long? productId = null, string[]? tags = null,
         long? companyId = null, string? subject = null, string? ticketType = null, IEnumerable<FileAttachment>? files = null)
     {
@@ -106,7 +106,7 @@ public class UpdateTicketRequest : IRequestWithAttachment, IRequestWithAdditiona
     /// Key value pairs containing the names and values of custom fields.
     [JsonProperty(CustomFieldsName)]
     [MultipartIgnore]
-    public Dictionary<string, string?>? CustomFields { get; }
+    public Dictionary<string, object?>? CustomFields { get; }
 
     /// Timestamp that denotes when the ticket is due to be resolved
     [JsonProperty("due_by")]
@@ -152,7 +152,7 @@ public class UpdateTicketRequest : IRequestWithAttachment, IRequestWithAdditiona
         foreach (var customField in CustomFields ?? [])
         {
             var key = $"{CustomFieldsName}[{customField.Key}]";
-            var value = customField.Value ?? string.Empty;
+            var value = customField.Value?.ToString() ?? string.Empty;
 
             yield return (new StringContent(value), key);
         }
